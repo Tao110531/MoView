@@ -1,0 +1,17 @@
+{
+  "name": "moview-browser-tests",
+  "private": true,
+  "type": "module",
+  "description": "MoView 的 Chrome 回归测试（不含浏览器本体）",
+  "scripts": {
+    "test": "node test-week17.mjs && node test-playback.mjs && node test-labs.mjs && node state-check.mjs && node responsive-check.mjs",
+    "test:week17": "node test-week17.mjs",
+    "test:playback": "node test-playback.mjs",
+    "test:labs": "node test-labs.mjs",
+    "test:state": "node state-check.mjs",
+    "test:responsive": "node responsive-check.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
